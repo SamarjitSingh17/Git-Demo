@@ -20,14 +20,14 @@ int main()
     int n;
     cout << "Enter Size of Array: " << endl;
     cin >> n;
-    vector<int> v(n, 0);
+    vector<int> arr(n, 0);
     cout << "Enter Elements: " << endl;
     for (int i = 0; i < n; i++)
     {
-        cin >> v[i];
+        cin >> arr[i];
     }
     vector<int> duplicate;
-    findDuplicate(v, duplicate);
+    findDuplicate(arr, duplicate);
     if (duplicate.size() == 0)
     {
         cout << "No duplicate" << endl;
